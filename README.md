@@ -95,7 +95,7 @@ If you just want to test the app without full training, the Gradio interface in 
 ## 🌐 Deployment
 
 - Locally with Gradio  
-- Hugging Face Spaces : 
+- Hugging Face Spaces : https://huggingface.co/spaces/VishnumayaR/email-phishing-detector
 
 ---
 
